@@ -115,7 +115,7 @@
 ## 1.10 制作物・参考資料
 
 ### URL
-*http://localhost:8080/QuizTeamB%20toda/login.jsp*
+*http://13.208.226.229:8080/QuizTeamB/login.jsp*
 
 ---
 
